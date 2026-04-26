@@ -1,0 +1,11 @@
+{
+  "name": "dunhuang-shijing-database",
+  "version": "1.0.0",
+  "description": "敦煌《诗经》传本文献异文数据库",
+  "scripts": {
+    "start": "serve -s . -l 3000"
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  }
+}

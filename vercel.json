@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "name": "dunhuang-shijing-database",
+  "public": true,
+  "github": {
+    "enabled": false
+  }
+}
